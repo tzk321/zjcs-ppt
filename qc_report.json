@@ -1,0 +1,310 @@
+{
+  "pages": 43,
+  "slides": 43,
+  "configurations": 21,
+  "sources": 18,
+  "geometric_estimate_issues": [],
+  "render_checks": [
+    {
+      "page": 1,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 2,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 3,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 4,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 5,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 6,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 7,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 8,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 9,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 10,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 11,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 12,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 13,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 14,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 15,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 16,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 17,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 18,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 19,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 20,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 21,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 22,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 23,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 24,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 25,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 26,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 27,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 28,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 29,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 30,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 31,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 32,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 33,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 34,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 35,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 36,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 37,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 38,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 39,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 40,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 41,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 42,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    },
+    {
+      "page": 43,
+      "han_missing": {},
+      "han_extra": {},
+      "outside_slide": [],
+      "unmapped_words": []
+    }
+  ]
+}
